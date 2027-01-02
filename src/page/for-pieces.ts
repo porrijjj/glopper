@@ -74,11 +74,13 @@ export * from './pieces/section.tsx';
 export * from './pieces/shelf.tsx';
 export * from './pieces/skeleton.tsx';
 export * from './pieces/spots.tsx';
+export * from './pieces/starts.ts';
 export * from './pieces/status.tsx';
 export * from './pieces/table.tsx';
 export * from './pieces/tabs.tsx';
 export * from './pieces/text-box.tsx';
 export * from './pieces/thumb.tsx';
+export * from './pieces/tick.tsx';
 export * from './pieces/time-bar.tsx';
 export * from './pieces/time.tsx';
 export * from './pieces/timeline.tsx';
@@ -90,6 +92,7 @@ export * from './pieces/value.tsx';
 export * from './pieces/walk.ts';
 export * from './pieces/web-link.tsx';
 export * from './pieces/website.tsx';
+export * from './pieces/program.tsx';
 export * from './pieces/words.ts';
 
 /** The form of what they are handed, so somebody can make some up. */
